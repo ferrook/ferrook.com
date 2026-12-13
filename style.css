@@ -74,6 +74,11 @@ body {
 
 .link:hover { color: var(--ink); }
 
+.links {
+  display: flex;
+  gap: clamp(16px, 3vw, 24px);
+}
+
 .hero {
   flex: 1;
   position: relative;
@@ -115,6 +120,14 @@ h1 {
   margin: 14px 0 32px;
   font-size: clamp(18px, 2.4vw, 22px);
   color: var(--muted);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px 24px;
 }
 
 .button {
